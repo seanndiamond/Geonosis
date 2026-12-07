@@ -10,7 +10,8 @@
     "CURRENT_STATE.json",
     "CONTINUOUS_READING_PROVENANCE_STANDARD.md",
     "CONTINUOUS_READING_EXCERPT_SCHEMA.json",
-    "POSSIBILITY_IS_NOT_PROVENANCE_STANDARD.md"
+    "POSSIBILITY_IS_NOT_PROVENANCE_STANDARD.md",
+    "STOPPING_AND_RESEARCH_EXPENDITURE_STANDARD.md"
   ],
   "evidence_staircase": [
     "CITED",
@@ -115,6 +116,14 @@
       "status": "CURRENT_OPERATING_RULE_REOPENABLE",
       "standard": "POSSIBILITY_IS_NOT_PROVENANCE_STANDARD.md",
       "summary": "Hypothetical coexistence requires derivation; preserve scoped demonstration failures and apply equal evidentiary burdens."
+    },
+    {
+      "id": "COP-I-13",
+      "title": "Evidentiary stopping and research expenditure",
+      "effective_date": "2026-12-07",
+      "status": "CURRENT_OPERATING_RULE_REOPENABLE",
+      "standard": "STOPPING_AND_RESEARCH_EXPENDITURE_STANDARD.md",
+      "summary": "Issue scoped findings after reasonable examination; unsupported possibilities do not suspend findings or transfer unlimited search burdens; retain material reopening triggers and disclose referral provenance and human expenditure."
     }
   ]
 }
