@@ -1,7 +1,7 @@
 {
   "schema": "CourtOfProvenance.CurrentState.v1",
   "system": "Court of Provenance",
-  "state_date": "2026-12-07",
+  "state_date": "2026-12-10",
   "status": "canonical_public_adjudication_subsystem",
   "canonical_directory": "/court-of-provenance/",
   "governing_documents": [
@@ -85,6 +85,12 @@
       "status": "FAILED",
       "finding": "Reconstructed continuous rope correspondence with the examined surviving wall segment failed on submitted record; complete historical scene remains unresolved. Claude examination reported, not independently reproduced.",
       "record": "observations/EGY-OBS-2026-002-djehutihotep-reconstruction-correspondence.md"
+    },
+    {
+      "id": "EPIG-OBS-2026-002",
+      "status": "FAILED",
+      "finding": "Assistant's submissions selected from prominent foundational examples did not complete the requested mark-to-sound derivation. Present hearing closed, reopenable; underlying historical question not universally adjudicated.",
+      "record": "observations/EPIG-OBS-2026-002-leading-phonetic-submissions-closure.md"
     }
   ],
   "transformation_protocol": [
