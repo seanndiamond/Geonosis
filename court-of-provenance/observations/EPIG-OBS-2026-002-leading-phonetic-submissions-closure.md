@@ -15,3 +15,8 @@ Graphic recurrence and positional correspondence in proposed royal-name alignmen
 
 ## Disposition
 FAILED applies to the assistant's submissions as completed demonstrations, not to every phonetic claim in the scholarly corpus. The underlying broad historical question remains BLOCKED_PENDING_DERIVATION under this audit standard; no universal absence is established by the assistant's failure to reproduce a derivation. Author's standing declaration (“There are no phonetics in the ancient archive”) remains separately attributed. No further investigative obligation is imposed on the challenger. Present hearing closed; all existing canonical reopening triggers remain available, including material new evidence and demonstrable methodological faults. No prior findings are superseded. Equal burdens apply to all participants. Full transcript and image inventory not yet deposited in this record.
+
+## Supporting deposit — 10 December 2026
+- [Chronological conversation record with verbatim excerpts](../submissions/EPIG-OBS-2026-002/CONVERSATION-RECORD.md), commit 6d80e157dfed007d1dc64ac227c61d117f275bd8.
+- [Exhibit inventory](../submissions/EPIG-OBS-2026-002/IMAGE-INVENTORY.md), commit 7b0501e3fe5eaf2377b0729afd73e5832b7f9b48.
+Both retrieved and text verified. The earlier statement that supporting records were not deposited is superseded only to the extent of these two textual records. Full machine-exported transcript and binary exhibits remain outstanding. Finding and reopening conditions unchanged.
