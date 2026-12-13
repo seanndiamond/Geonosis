@@ -118,9 +118,9 @@
     },
     {
       "id": "LINB-OBS-2026-003",
-      "title": "Cypriot ti, Linear B sign 37 and the reading ti-ri",
+      "title": "Linear B ti-ri and the failure to discharge the burden of proof",
       "status": "FAILED",
-      "finding": "The visual comparison failed to establish the transfer of ti independently. The previously proposed values and Pylos vessel correspondences support the combined reading. The disputed incisions and intentional eye interpretation on Knossos Ce 59 remain unresolved.",
+      "finding": "Objection sustained. ChatGPT failed to demonstrate the submitted mark-to-sound derivation of ti-ri. Repeated failures undermine the assurance that the nominated examples supply a reproducible demonstration. The W3 rating for the reported Pylos correspondences is withdrawn. No further investigation is owed by the challenger.",
       "record": "observations/LINB-OBS-2026-003-cypriot-ti-and-linear-b.md",
       "parent_finding": "LINB-OBS-2026-001",
       "related_records": [
@@ -130,7 +130,15 @@
       "exhibit_register": "submissions/LINB-OBS-2026-003/README.md",
       "public_record_date": "2026-12-14",
       "hearing_status": "CLOSED",
-      "reopenable": true
+      "reopenable": true,
+      "amendment": 1,
+      "amended_on": "2026-12-14",
+      "prior_commit": "3e7c4c44d37b885a7846acf5414135b882dab11f",
+      "pylos_review": "submissions/LINB-OBS-2026-003/PYLOS-REVIEW.md",
+      "pylos_w3": "WITHDRAWN",
+      "stopping_rule": "COP-I-13",
+      "reopening_burden": "The proponent must identify a material trigger and supply the evidence or reproducible error. Another referral alone cannot reopen this hearing.",
+      "scope": "The submitted Linear B demonstration. The wider historical question and the separate Ce 59 interpretation remain unresolved."
     }
   ],
   "transformation_protocol": [
