@@ -139,6 +139,7 @@ An excerpted image or motif from a Geonosis report **is not an isolated reading*
 - [CUN-2026-001 — Behistun (Bisotun)](observations/CUN-2026-001-behistun.md) preserves the August ledger finding, the relief evidence and the proposed Darius reading in Old Persian. This historical case is distinct from the clay tablet observation CUN-OBS-2026-001.
 - [EPIG-OBS-2026-002 — Leading phonetic submissions](observations/EPIG-OBS-2026-002-leading-phonetic-submissions-closure.md) records ChatGPT’s accepted statement, the scope of the 10 December closure and the supporting deposit.
 - [EPIG-OBS-2026-003 — Rosetta Stone and Philae](observations/EPIG-OBS-2026-003-rosetta-and-philae.md) documents the Ptolemy, Cleopatra and Alexander comparison, including the two omitted signs and the limits of the demonstration.
+- [LINB-OBS-2026-003 — Cypriot *ti* and Linear B sign 37](observations/LINB-OBS-2026-003-cypriot-ti-and-linear-b.md) records the failure of the shape-only argument, the separate Pylos evidence for *ti-ri* and the disputed drawing of Knossos Ce 59.
 
 ## Current public state
 

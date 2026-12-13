@@ -1,7 +1,7 @@
 {
   "schema": "CourtOfProvenance.CurrentState.v1",
   "system": "Court of Provenance",
-  "state_date": "2026-12-13",
+  "state_date": "2026-12-14",
   "status": "canonical_public_adjudication_subsystem",
   "canonical_directory": "/court-of-provenance/",
   "governing_documents": [
@@ -114,6 +114,22 @@
       "parent_finding": "EPIG-OBS-2026-002",
       "derivation_status": "BLOCKED_PENDING_DERIVATION",
       "public_record_date": "2026-12-13",
+      "reopenable": true
+    },
+    {
+      "id": "LINB-OBS-2026-003",
+      "title": "Cypriot ti, Linear B sign 37 and the reading ti-ri",
+      "status": "FAILED",
+      "finding": "The visual comparison failed to establish the transfer of ti independently. The previously proposed values and Pylos vessel correspondences support the combined reading. The disputed incisions and intentional eye interpretation on Knossos Ce 59 remain unresolved.",
+      "record": "observations/LINB-OBS-2026-003-cypriot-ti-and-linear-b.md",
+      "parent_finding": "LINB-OBS-2026-001",
+      "related_records": [
+        "LINB-OBS-2026-002",
+        "EPIG-OBS-2026-002"
+      ],
+      "exhibit_register": "submissions/LINB-OBS-2026-003/README.md",
+      "public_record_date": "2026-12-14",
+      "hearing_status": "CLOSED",
       "reopenable": true
     }
   ],
