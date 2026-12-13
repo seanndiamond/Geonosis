@@ -2,6 +2,8 @@
 
 **Standing operating rule · Version 1.0 · Approved by Sean Diamond on 14 December 2026, Melbourne**
 
+[The Geonosis Invocation](GEONOSIS_INVOCATION.md)
+
 ## Begin with the image
 
 For Geonosis ancient archive research, **work from the hypothesis that the ancient archive contains no phonetic encoding.** This is a revisable premise for investigation. It carries no evidentiary weight of its own. Record contrary evidence even when it challenges the premise.
