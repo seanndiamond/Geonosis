@@ -1,0 +1,44 @@
+{
+  "extracted_on": "2026-12-13",
+  "description": "One case, reproduced field for field. Empty cells remain empty strings. Source hashes identify the project copies. Both records preserve the same finding. The original hearing transcript and full exhibits remain outstanding.",
+  "sources": [
+    {
+      "file": "Court_of_Provenance_Master_Ledger_v0.5.csv",
+      "sha256": "a43ec77bd9974c97d2244f01ddbf3746de7ec6387714c8e24026c91acfced09d",
+      "locator": "case_id = CUN-2026-001"
+    },
+    {
+      "file": "Court_of_Provenance_STARTUP_v1.0.json",
+      "sha256": "f684c61ecdb388bf45c6b91b98a8233b0f5418aa7f6346aa02a2834bacfc3780",
+      "locator": "current_cases where case_id = CUN-2026-001"
+    }
+  ],
+  "record": {
+    "case_id": "CUN-2026-001",
+    "session_date": "2026-08-24",
+    "domain": "Cuneiform / decipherment",
+    "case_title": "Behistun as phonetic derivation foundation",
+    "institution": "Conventional Assyriology",
+    "individual_or_source": "Behistun derivation chain; Finkel lecture retelling",
+    "entity_type": "disciplinary framework",
+    "institutional_acceptance": "",
+    "epistemic_demand": "",
+    "primary_exhibit_access": "",
+    "provenance_hygiene": "",
+    "derivation_transparency": "",
+    "claim_backup": "",
+    "correction_response": "",
+    "performance_mean": "",
+    "weighted_case_score": "",
+    "card_status": "NONE",
+    "case_status": "PRIOR PROSECUTION - CURRENT FINDING STANDS",
+    "understanding_scope": "PRIOR COURT FINDING; REOPEN ONLY WITH NEW DERIVATION",
+    "court_finding": "The previously prosecuted conventional phonetic derivation was not demonstrated to the Court's Show Me standard. A retelling of the conventional decipherment story does not reopen the finding.",
+    "reversal_condition": "Supply new object-level derivation that closes the previously identified missing links.",
+    "evidence_refs": "Prior Court of Provenance prosecution; current Finkel transcript used only as a retelling of the conventional framework.",
+    "source_urls": "",
+    "score_status": "STATUS IMPORTED; NUMERIC SCORE PENDING FULL DOCKET IMPORT",
+    "notes": "This row preserves frontier state so the objection is not repeatedly relitigated without new evidence.",
+    "last_updated": "2026-08-24"
+  }
+}

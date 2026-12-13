@@ -1,7 +1,7 @@
 {
   "schema": "CourtOfProvenance.CurrentState.v1",
   "system": "Court of Provenance",
-  "state_date": "2026-12-10",
+  "state_date": "2026-12-13",
   "status": "canonical_public_adjudication_subsystem",
   "canonical_directory": "/court-of-provenance/",
   "governing_documents": [
@@ -55,7 +55,9 @@
     "VIS-OBS-2026-001",
     "LINB-OBS-2026-001",
     "EPIG-OBS-2026-001",
-    "EGY-OBS-2026-002"
+    "EGY-OBS-2026-002",
+    "CUN-2026-001",
+    "EPIG-OBS-2026-003"
   ],
   "current_findings": [
     {
@@ -91,6 +93,28 @@
       "status": "FAILED",
       "finding": "Assistant's submissions selected from prominent foundational examples did not complete the requested mark-to-sound derivation. Present hearing closed, reopenable; underlying historical question not universally adjudicated.",
       "record": "observations/EPIG-OBS-2026-002-leading-phonetic-submissions-closure.md"
+    },
+    {
+      "id": "CUN-2026-001",
+      "title": "Behistun (Bisotun) and the derivation of Old Persian sign values",
+      "status": "BLOCKED_PENDING_DERIVATION",
+      "finding": "The prior Court entry records that the submitted conventional phonetic derivation did not meet the Show Me standard. The full earlier docket remains incomplete. The prior finding stands.",
+      "record": "observations/CUN-2026-001-behistun.md",
+      "prior_record_date": "2026-08-24",
+      "ledger_extract": "submissions/CUN-2026-001/ledger-extract.json",
+      "public_record_date": "2026-12-13",
+      "reopenable": true
+    },
+    {
+      "id": "EPIG-OBS-2026-003",
+      "title": "The Rosetta Stone and the Philae obelisk",
+      "status": "FAILED",
+      "finding": "ChatGPT did not complete the original mark to sound demonstration for the cartouches examined. Positional correspondences were admitted. The full derivation remains blocked on this record.",
+      "record": "observations/EPIG-OBS-2026-003-rosetta-and-philae.md",
+      "parent_finding": "EPIG-OBS-2026-002",
+      "derivation_status": "BLOCKED_PENDING_DERIVATION",
+      "public_record_date": "2026-12-13",
+      "reopenable": true
     }
   ],
   "transformation_protocol": [
