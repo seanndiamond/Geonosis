@@ -11,6 +11,10 @@ It exists to answer a simple question:
 
 The Court is not a truth machine and does not create authority by declaration. It is a run-sheet for keeping claims, evidence, derivation, contradiction, supersession, and reopening visible.
 
+## Standing rule for Geonosis ancient archive research
+
+[Archive research protocol](ARCHIVE_RESEARCH_PROTOCOL.md) · Approved 14 December 2026. Begin image-first under the revisable no-phonetics hypothesis. Preserve competing evidence and require the proponent to investigate it. The protocol implements the existing evidence and stopping rules.
+
 ## One Court, many callers
 
 The Court has one canonical home in this directory.

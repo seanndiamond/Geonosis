@@ -18,6 +18,8 @@ This repository is being built as the **public audit trail of the work**, not me
 
 ## Start here
 
+**Ancient archive research** — [Standing image-first protocol](court-of-provenance/ARCHIVE_RESEARCH_PROTOCOL.md) · [Current Court findings](court-of-provenance/CURRENT_STATE.json). Begin with the unmarked source under a revisable no-phonetics hypothesis. The proponent of a new claim carries the work of demonstrating it.
+
 **October 2026 Court continuity:** [Geonosis relational literacy and dynamic reading record](archive/canonical/COP_CONTINUITY_2026-10-18_GEONOSIS.json). This dated additive JSON records the author's discovery chronology, active ontology, new method definitions, Linear B hearing pointers, and the rule to return to existing provenance rather than relitigating the whole programme.
 
 1. **[Public Constitution](archive/canonical/PUBLIC_CONSTITUTION.md)** — the research rules.
