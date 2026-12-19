@@ -114,7 +114,7 @@ The repository separates claims instead of blending them into one persuasive par
 | Observation | A feature is visibly present or absent. |
 | Operator | A constrained functional relation is proposed. |
 | Grammar | Operators form a local sequence/system. |
-| Recurrence | The grammar repeats across comparable cases. |
+| [Recurrence](method/2026-12-20-RELATIONAL_RECURRENCE.md) | The recurrence we seek is the recurrence of intelligible relationships. The images themselves are free to change. |
 | Prediction | The model forecasts unseen evidence before inspection. |
 | Reproduction | Independent observers recover the central mapping. |
 | External validation | Domain testing supports the specific proposition tested. |
