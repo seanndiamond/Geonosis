@@ -1,7 +1,7 @@
 {
   "schema": "CourtOfProvenance.CurrentState.v1",
   "system": "Court of Provenance",
-  "state_date": "2026-12-14",
+  "state_date": "2026-12-30",
   "status": "canonical_public_adjudication_subsystem",
   "canonical_directory": "/court-of-provenance/",
   "governing_documents": [
@@ -58,7 +58,8 @@
     "EPIG-OBS-2026-001",
     "EGY-OBS-2026-002",
     "CUN-2026-001",
-    "EPIG-OBS-2026-003"
+    "EPIG-OBS-2026-003",
+    "EPIG-OBS-2026-004"
   ],
   "current_findings": [
     {
@@ -140,6 +141,24 @@
       "stopping_rule": "COP-I-13",
       "reopening_burden": "The proponent must identify a material trigger and supply the evidence or reproducible error. Another referral alone cannot reopen this hearing.",
       "scope": "The submitted Linear B demonstration. The wider historical question and the separate Ce 59 interpretation remain unresolved."
+    },
+    {
+      "id": "EPIG-OBS-2026-004",
+      "title": "One will do — Gemini’s challenge to the book",
+      "status": "FAILED",
+      "hearing_status": "CLOSED",
+      "finding": "Gemini did not complete the mark-to-sound demonstration under the book’s stated test in this exchange. It retained its broader confidence in conventional decipherment. The historical question and the graduation interpretation remain separate and unresolved by this hearing.",
+      "public_record_date": "2026-12-30",
+      "record": "observations/EPIG-OBS-2026-004-gemini-challenge.md",
+      "exhibit_register": "submissions/EPIG-OBS-2026-004/README.md",
+      "conversation_record": "submissions/EPIG-OBS-2026-004/CONVERSATION-RECORD.md",
+      "related_records": [
+        "EPIG-OBS-2026-002",
+        "EPIG-OBS-2026-003",
+        "LINB-OBS-2026-003"
+      ],
+      "stopping_rule": "COP-I-13",
+      "reopenable": true
     }
   ],
   "transformation_protocol": [

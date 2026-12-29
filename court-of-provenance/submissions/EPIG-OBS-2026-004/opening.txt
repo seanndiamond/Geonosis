@@ -1,0 +1,121 @@
+would you like to review then test the premise of this new book?
+
+Tested the book's premise against its own falsification rules.
+There Are No Phonetics in the Ancient Archive: Why Would There Be? (Sean Diamond, Geonosis, 2026) is an unusually engaging, self-aware piece of outsider research—and under its own strict falsification rules, its headline premise doesn't survive contact with the evidence.
+
+Review of the Book
+What makes this 302-page investigation genuinely enjoyable to read is its epistemic honesty. Most contrarian books bury their errors; Diamond publishes them. When he realizes his objection to the Pylos tripod handle count doesn't hold, or that a footnote damage claim he cited for Chicago Syllabary line 229 actually belonged to line 231 (pp. 141, 287–288), he openly withdraws both. The writing is brisk and visual, the analogies in Part I (like the Codex Seraphinianus, rebus puzzles, and the 1993 WIPP nuclear marker) clearly illustrate how hard it is to separate a picture from a schematic, and his critique of transcription hygiene—showing how clean modern redrawings flatten out subtle physical details—is sharp and well-taken.
+
+Still, three structural tensions undercut the central argument:
+
+A steep double standard between Part II and Part III. In Part II, Diamond demands a hermetically sealed, zero-prior-assumption "Evidentiary Staircase" before accepting any phonetic reading. In Part III (Reading the Archive), however, he applies mirroring, rotation, and 56–58% transparency overlays—trying over 500 arrangements on a 3 cm Ur III Drehem clay receipt (Met 11.217.19, p. 231)—to discover Elataya (a girl derived as a truncated anagram of "a clay tablet", p. 261), an elephant, and "a dog giving a girl consciousness." He candidly notes that "No new controlled blind trials are reported here" (pp. 10, 300), yet gives his own interpretive method a vastly longer leash than mainstream epigraphy.
+
+Conflating monumental messages with administrative scrap paper. The subtitle asks Why Would There Be?, framing ancient marks through long-term communication problems like the Voyager Golden Record. But the book's Register of Material Traditions (p. 7) lumps Stonehenge and Nazca together with Ur III lamb receipts and Linear B palace inventories. A receipt written for Monday morning and a tablet baked by an accidental palace fire weren't built for readers 4,000 years away; they were built for bureaucrats who already spoke the language.
+
+An impossibly strict bar for "independence." Treating every intermediate historical link as suspect—such as questioning a reading because the exact physical chart a scholar held on a given afternoon isn't reproduced—sets a threshold that would invalidate most of empirical science. No epigrapher claims phonetic signs reveal their sounds from shape alone; the actual test is out-of-sample prediction.
+
+Testing the Premise Against the Book's Own Rules
+Diamond sets an admirably clear falsification standard up front:
+
+No cherry-picking (p. 6): "A collection admitted to the investigation stays in it. Linear B cannot be removed because somebody produces convincing evidence that it records Greek. Egyptian hieroglyphs cannot be removed because somebody demonstrates a phonetic use of a particular bird."
+
+Single-counterexample rule (pp. 7, 9, 218): "Any independently demonstrated phonetic application within the defined archive, including material the author has never previously examined, is sufficient to overturn it... One will do."
+
+Here is how that premise performs across three tests.
+
+Test 1: Linear B (PY Ta 641 — Inside the Register)
+Diamond himself admits this case sits "very close to the circle in the corner" (p. 217), and for good reason. In June 1952, Michael Ventris finalized Work Note 20 and circulated his provisional syllabary before PY Ta 641 (the Pylos "Tripod Tablet") was read. When archaeologist Carl Blegen applied Ventris's values cold to the newly unearthed tablet, the marks lined up directly with the vessel pictograms drawn beside them:   
+Amazon Web Services
++ 1
+
+Sign Sequence	Ventris Reading	Physical Pictogram / Meaning
+ti-ri-po-de	tripode (dual)	Three-legged pot, paired count
+ti-ri-po	tripos (singular)	Recurs twice as singular
+qe-to-ro-we	qwetrowes	Four-handled vessel
+ti-ri-wo-we / ti-ri-jo-we	triowes	Three-handled vessel
+a-no-we	anowes	Handleless vessel
+   
+Antigone
++ 1
+In his own letter to Ventris, Blegen asked: "All this seems too good to be true. Is coincidence excluded?". Mathematically, it is. The odds that an arbitrary grid fixed before reading the tablet would simultaneously predict Greek dual-versus-singular inflection, exact handle counts (4, 3, and 0), and the word for "tripod" beside drawings of tripods are vanishingly small. Even without a photograph of the exact piece of paper on Blegen's desk, the core requirement—fixed values predicting unseen physical evidence—is cleanly met.   
+Antigone
+
+Test 2: Egyptian Hieroglyphs (Held-Out Texts Beyond 1822)
+The book stops its Egyptology staircase at Champollion's Lettre à M. Dacier (September 1822) and leaves Alexandros "pending." Yet Champollion's system was already cross-checked inside the corpus when four signs shared between the Ptolemy and Cleopatra cartouches carried identical sound values—and then unlocked native Egyptian royal names like Ramesses and Thutmose via Coptic. More decisively, in 1866—decades after Champollion died—Karl Richard Lepsius discovered the Decree of Canopus at Tanis, a completely held-out trilingual stele written in Egyptian hieroglyphs, Demotic, and Koine Greek. It provided a massive, independent out-of-sample test containing a greater variety of hieroglyphs than the Rosetta Stone itself, confirming the phonetic framework on a text its decipherer never saw.   
+Egyptos
++ 3
+
+Test 3: Maya Epigraphy (Beyond the Cacao Jar)
+Diamond rightly points out that chemical residue analysis of the Río Azul jar only proves what was inside it (cacao), and asks for the syllables ka and wa to be verified in unrelated words. In practice, that is already how phonetic decipherment is verified across the Maya corpus: the same syllabic signs function as phonetic complements and sound substitutions in unrelated semantic contexts, which is what distinguishes a phonetic value from an iconographic label.
+
+The Verdict
+If you hold There Are No Phonetics in the Ancient Archive to its own "one will do" standard (p. 7), the universal claim on the cover is overturned. PY Ta 641 inside the book clears the bar on blind morphological prediction, and the Decree of Canopus seals it from outside.   
+Antigone
++ 1
+
+Where the book does succeed is as a narrower methodological caution: modern redrawings can hide real physical details, unstated assumptions sneak into historical storytelling, and not every ancient mark system is phonetic. If Diamond ever writes a follow-up that puts his own Méthodê Glyph transparency overlays through the exact same pre-registered blind trials he demands of Ventris and Champollion, it would be a fascinating test to watch.
+
+
+his own interpretive method a vastly longer leash than mainstream epigraphy., because we can return to the images that led to the reading. For example the first image is the girl graduating/ they were built for bureaucrats who already spoke the language. how has this been demonstrated? questioning a reading because the exact physical chart a scholar held on a given afternoon isn't reproduced. the reason for the book is that it is not a one-off, the appropriate material is always missing, across all ancient corpra, beginning with the A-grade examples. So, to truly test the premise, please choose one example from the ancient archive and demonstrate how the sound is associated with the mark. One example from anywhere will do, but we must show the staircase. If these studies are so well established, it should be a fairly simple task. Thanks
+
+Demonstrated hieroglyphic phonetic value using the lion mark.
+Fair pushback—and looking at c1005 graduation.jpg, I can see the exact symmetric silhouette you're returning to. Being able to pull up the source image makes a reading repeatable (you can point someone to the same frame again). The remaining distinction is between repeatability and blind convergence: whether an independent viewer, not told what to look for, would reliably arrive at "girl graduating" from that mirrored overlay rather than a mask, a crest, or an abstract form.
+
+On your second question—how do we know tablets were "built for bureaucrats who already spoke the language"? Honestly, that isn't proven by a note buried next to them saying "for internal office use." It's an inference from context and repetition: palace storehouse rooms filled with standardised counts, dates, and disbursements of livestock and grain. Still, you're right to separate that inference from the core claim. So let's leave the sociological assumption aside and run your exact test: one single mark, one sound, every rung of the staircase visible.
+
+One Example: The Lion Mark (𓃭, Gardiner E23) = /l/
+You don't need an Egyptologist's word for this, and you don't need a missing chart from someone's desk. You need two surviving physical objects that sit in public collections—the Rosetta Stone (British Museum) and the Philae/Bankes Obelisk (Kingston Lacy, Dorset)—plus the ability to match positions.   
+Egyptology Masterclass
+
+Rung 1 — Anchor the sounds in a continuous language.
+Both monuments carry parallel Koine Greek inscriptions, a language whose alphabet and sounds have remained continuously readable from Antiquity to today.   
+Egyptology Masterclass
+
+On the Rosetta Stone, the royal name in the Greek text is Ptolemaios (P-T-O-L-E-M-A-I-O-S).
+
+On the base of the Philae Obelisk, the royal name in the Greek text is Kleopatra (K-L-E-O-P-A-T-R-A).
+
+
+Egyptology Masterclass
+Rung 2 — Isolate the matching physical frames.
+On both stones, the corresponding hieroglyphic royal names sit inside oval rope frames (cartouches) tied at one end. You don't have to guess which direction to read: animal signs face toward the start of the line, and the tied bar marks the end.   
+Egyptology Masterclass
+
+Rung 3 — Lay out the two sign sequences as carved (no prior Egyptian assumed).
+
+Ptolemy (Rosetta Stone): 𓊪 (stool) · 𓏏 (loaf) · 𓍯 (lasso) · 𓃭 (lion) · 𓐝 (Aa15) · 𓇋𓇋 (two reeds) · 𓋴 (folded cloth)   
+Egyptology Masterclass
++ 1
+
+Cleopatra (Philae Obelisk): 𓈎 (hill slope) · 𓃭 (lion) · 𓇋 (reed) · 𓍯 (lasso) · 𓊪 (stool) · 𓄿 (vulture) · 𓂧 (hand) · 𓂋 (mouth) · 𓄿 (vulture) · (plus 𓏏 feminine ending and 𓆇 silent egg determinative)   
+Egyptology Masterclass
++ 1
+
+Rung 4 — Check the cross-position lock.
+Three identical marks appear in both names, and each one jumps to a different slot that tracks the Greek spelling:
+
+Shared Hieroglyph	Position in P-T-O-L-E-M-A-I-O-S	Position in K-L-E-O-P-A-T-R-A	Greek Sound
+Stool 𓊪 (Q3)	1st sign	5th sign	P
+Lasso 𓍯 (V4)	3rd sign	4th sign	O
+Lion 𓃭 (E23)	4th sign	2nd sign	L
+(The hand 𓂧 in Cleopatra sits in the t/d slot where Ptolemy uses the loaf 𓏏, and the single reed 𓇋 in Cleopatra matches the doubled reeds 𓇋𓇋 in Ptolemy).   
+Egyptology Masterclass
++ 1
+
+Rung 5 — Rule out a picture or symbolic meaning.
+If 𓃭 were a picture of a lion expressing royal courage, or a piece of a hidden schematic, there would be no reason for a stool, a lasso, and a lion to reshuffle from slots 1–3–4 in Ptolemaios to slots 5–4–2 in Kleopatra. Those two Greek names share no thematic overlap in meaning; what they share is three spoken consonants/vowels (P, O, L) in those exact slots. The most direct link between the mark 𓃭 and the real world is the sound /l/.   
+Egyptology Masterclass
+
+Rung 6 — Check it on held-out stones.
+Once 𓃭 = /l/ is locked in from those two names, it stays true on texts that weren't used to derive it:
+
+It sits in the L slot of other Greek royal names (such as Alexandros).
+
+Decades after Champollion died, Karl Richard Lepsius excavated the Decree of Canopus at Tanis in 1866—a completely unseen trilingual stele (hieroglyphic, Demotic, Koine Greek) containing more hieroglyphs than the Rosetta Stone—and the same sound-slot mapping held up.
+
+One Fair Qualification
+To be completely faithful to the record, 𓃭 wasn't originally invented for Greek /l/. In native Egyptian words, it normally carries the value rw. Because Egyptian didn't have a separate letter for /l/, Ptolemaic scribes deliberately repurposed the rw sign to represent Greek /l/ when writing foreign royal names.   
+Egyptology Masterclass
++ 1
+
+That doesn't rescue the universal title claim—if anything, repurposing an existing sign purely for its approximate sound is the textbook definition of phonetics from page 8 of your book ("the deliberate use of a mark to represent a sound of speech"). Where your staircase test does draw blood is on weaker, single-source readings across ancient corpora where people quietly skip Rungs 4 and 6 and treat a plausible narrative as proof. On the lion 𓃭, though, every rung sits out in the open on surviving stone.

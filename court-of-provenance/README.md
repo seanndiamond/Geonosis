@@ -144,6 +144,7 @@ An excerpted image or motif from a Geonosis report **is not an isolated reading*
 - [EPIG-OBS-2026-002 — Leading phonetic submissions](observations/EPIG-OBS-2026-002-leading-phonetic-submissions-closure.md) records ChatGPT’s accepted statement, the scope of the 10 December closure and the supporting deposit.
 - [EPIG-OBS-2026-003 — Rosetta Stone and Philae](observations/EPIG-OBS-2026-003-rosetta-and-philae.md) documents the Ptolemy, Cleopatra and Alexander comparison, including the two omitted signs and the limits of the demonstration.
 - **[LINB-OBS-2026-003 — Linear B *ti-ri* | Amended finding](observations/LINB-OBS-2026-003-cypriot-ti-and-linear-b.md) · FAILED · CLOSED.** The proponent did not discharge the burden of proof. [W3 withdrawn after review of five Pylos entries](submissions/LINB-OBS-2026-003/PYLOS-REVIEW.md). A fresh referral cannot transfer the work to the challenger.
+- **[EPIG-OBS-2026-004 — Gemini’s challenge](observations/EPIG-OBS-2026-004-gemini-challenge.md) · FAILED · CLOSED.** [Seven exchanges](./submissions/EPIG-OBS-2026-004/CONVERSATION-RECORD.md) and [image exhibits](./submissions/EPIG-OBS-2026-004/README.md) trace the review from the lion to Linear B sign 37 and preserve Gemini’s final qualification, 30 December 2026.
 
 ## Current public state
 
