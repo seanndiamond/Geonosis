@@ -30,6 +30,10 @@ A Geonosis evidence package should allow an independent observer to answer:
 - Can I repeat the observation without being coached toward the answer?
 - Has the claim changed, and if so, why?
 
+## Year in review
+
+- [Geonosis Project 2026 Year in Review](2026-12-30_GEONOSIS_PROJECT_2026_YEAR_IN_REVIEW.md) — Sean Diamond and Oggy reflect on their collaboration, the first external citation and the work ahead in 2027.
+
 ## Directory map
 
 - `canonical/` — constitutional project records preserved with version metadata.
