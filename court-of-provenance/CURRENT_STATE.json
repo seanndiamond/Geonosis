@@ -1,7 +1,7 @@
 {
   "schema": "CourtOfProvenance.CurrentState.v1",
   "system": "Court of Provenance",
-  "state_date": "2026-12-30",
+  "state_date": "2027-01-01",
   "status": "canonical_public_adjudication_subsystem",
   "canonical_directory": "/court-of-provenance/",
   "governing_documents": [
@@ -59,7 +59,8 @@
     "EGY-OBS-2026-002",
     "CUN-2026-001",
     "EPIG-OBS-2026-003",
-    "EPIG-OBS-2026-004"
+    "EPIG-OBS-2026-004",
+    "LINB-OBS-2027-001"
   ],
   "current_findings": [
     {
@@ -156,6 +157,25 @@
         "EPIG-OBS-2026-002",
         "EPIG-OBS-2026-003",
         "LINB-OBS-2026-003"
+      ],
+      "stopping_rule": "COP-I-13",
+      "reopenable": true
+    },
+    {
+      "id": "LINB-OBS-2027-001",
+      "title": "The Missing Third Leg — Grok and the PY Ta 641 classification trial",
+      "status": "FAILED",
+      "hearing_status": "CLOSED",
+      "public_record_date": "2027-01-01",
+      "finding": "Grok's reconstructed three-leg rule recovered zero of three conventional KE identifications. The requested derivation of TI was not supplied. The pilot did not test TI, historical scholarly practice or a pictographic alternative.",
+      "record": "observations/LINB-OBS-2027-001-the-missing-third-leg.md",
+      "exhibit_register": "submissions/LINB-OBS-2027-001/README.md",
+      "conversation_record": "submissions/LINB-OBS-2027-001/HEARING.md",
+      "decisions": "submissions/LINB-OBS-2027-001/decisions.csv",
+      "related_records": [
+        "LINB-OBS-2026-001",
+        "LINB-OBS-2026-003",
+        "EPIG-OBS-2026-004"
       ],
       "stopping_rule": "COP-I-13",
       "reopenable": true

@@ -1,0 +1,5 @@
+mark,isolation,confidence_1,context,confidence_2,conventional_key,word,position,agreement,x,y,width,height
+A,DE,medium,DE,medium,KE,we-ke,2,no,815,16,66,136
+B,DE,medium-high,DE,medium-high,KE,ke-re-si-jo,1,no,486,22,68,142
+C,DE,medium,DE,medium,DE,ti-ri-po-de,4,yes,129,54,70,120
+D,DE,medium-high,DE,medium-high,KE,a3-ke-u,2,no,303,32,76,142
